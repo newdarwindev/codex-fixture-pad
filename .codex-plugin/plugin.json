@@ -1,0 +1,8 @@
+{
+  "name": "codex-fixture-pad",
+  "version": "0.1.0",
+  "description": "Look up a GameCube-style button sequence in a published Codex fixture map.",
+  "author": {"name": "newdarwindev"},
+  "repository": "https://github.com/newdarwindev/codex-fixture-pad",
+  "skills": "./skills/"
+}
