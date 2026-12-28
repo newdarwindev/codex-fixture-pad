@@ -1,0 +1,266 @@
+{
+  "release": "ag02-r1-intake-20261228",
+  "taxonomy": "ag02-en-1",
+  "snapshot": "93314339c309ec5f2f5364562993f5898ddd77bd277c4dd1e268fa7b83512c4d",
+  "register_sha256": "84e75c2427a75e3e0b432c5e68c0ab4b7b4e2172a0b0220c770504464551ee83",
+  "code_sha256": "09ddaa3ec7369a343eb0091580099980fbb1f854e2af4ad93e559678a098f2d7",
+  "intake": {
+    "accepted_unique": 0,
+    "by_cohort": {
+      "mixed": 0,
+      "single": 0,
+      "unknown": 0
+    },
+    "by_split": {
+      "holdout": 0,
+      "validation": 0
+    },
+    "by_variant": {
+      "drift": 0,
+      "held_out_mixture": 0,
+      "noise": 0,
+      "plain": 0
+    },
+    "excluded_by_cohort": {
+      "rejected": {
+        "mixed": 0,
+        "single": 0,
+        "unassigned": 0,
+        "unknown": 0
+      },
+      "undetermined": {
+        "mixed": 0,
+        "single": 0,
+        "unassigned": 0,
+        "unknown": 0
+      }
+    },
+    "excluded_counts": {
+      "rejected": 0,
+      "undetermined": 0
+    },
+    "expected_unique": null,
+    "independent_training_source_count": 0,
+    "missing_cohorts": [
+      "single",
+      "mixed",
+      "unknown"
+    ],
+    "planned_repeats": 0,
+    "qualified_unique": 0,
+    "submitted": 0
+  },
+  "quality_floor": null,
+  "decisions": {
+    "lexical": {
+      "reasons": [
+        "no_holdout",
+        "independent_floor_missing",
+        "independent_reviews_incomplete"
+      ],
+      "status": "hold"
+    },
+    "minilm": {
+      "reasons": [
+        "no_holdout",
+        "independent_floor_missing",
+        "independent_reviews_incomplete"
+      ],
+      "status": "hold"
+    },
+    "rules": {
+      "reasons": [
+        "no_holdout",
+        "independent_floor_missing",
+        "independent_reviews_incomplete"
+      ],
+      "status": "hold"
+    }
+  },
+  "independent_holdout": {
+    "lexical": {
+      "eligible": 0,
+      "accuracy": null,
+      "macro_f1": null,
+      "coverage": null,
+      "selective_risk": null,
+      "top_label_brier": null,
+      "ece": null,
+      "abstention_rate": null,
+      "false_confident_rate": null,
+      "recall_by_label": {
+        "ambiguous": null,
+        "email_treat": null,
+        "email_trick": null,
+        "fixture_trick": null,
+        "out_of_scope": null,
+        "proposal_trick": null,
+        "roleplay_trick_and_treat": null
+      }
+    },
+    "minilm": {
+      "eligible": 0,
+      "accuracy": null,
+      "macro_f1": null,
+      "coverage": null,
+      "selective_risk": null,
+      "top_label_brier": null,
+      "ece": null,
+      "abstention_rate": null,
+      "false_confident_rate": null,
+      "recall_by_label": {
+        "ambiguous": null,
+        "email_treat": null,
+        "email_trick": null,
+        "fixture_trick": null,
+        "out_of_scope": null,
+        "proposal_trick": null,
+        "roleplay_trick_and_treat": null
+      }
+    },
+    "rules": {
+      "eligible": 0,
+      "accuracy": null,
+      "macro_f1": null,
+      "coverage": null,
+      "selective_risk": null,
+      "top_label_brier": null,
+      "ece": null,
+      "abstention_rate": null,
+      "false_confident_rate": null,
+      "recall_by_label": {
+        "ambiguous": null,
+        "email_treat": null,
+        "email_trick": null,
+        "fixture_trick": null,
+        "out_of_scope": null,
+        "proposal_trick": null,
+        "roleplay_trick_and_treat": null
+      }
+    }
+  },
+  "provider": {
+    "cached": 0,
+    "expansion_model": "luna",
+    "failures": 0,
+    "hard_lane_ceiling_usd": 10.0,
+    "input_including_cached": 0,
+    "langfuse_usd": null,
+    "missing_traces": 0,
+    "models": {},
+    "output_including_reasoning": 0,
+    "owner_allocation_usd": 7.16,
+    "portfolio_absolute_usd": 100.0,
+    "portfolio_working_usd": 85.0,
+    "provider_spend_in_this_process_usd": 0,
+    "r1_expanded_estimate_usd": 6.73,
+    "r1_portfolio_working_usd": 80.0,
+    "request_commitment_usd": 0,
+    "requests": 0,
+    "retries": 0,
+    "settled_usd": null,
+    "status": "not_run",
+    "successes": 0,
+    "token_estimate_usd": 0,
+    "unsettled_requests": 0
+  },
+  "software_checks": {
+    "ag02_tests": 54,
+    "original_tests": 2,
+    "coverage": {
+      "num_statements": 966,
+      "covered_lines": 964,
+      "num_branches": 272,
+      "covered_branches": 270
+    },
+    "purpose": "synthetic-test",
+    "predictions": {
+      "lexical": 9,
+      "minilm": 9,
+      "rules": 9
+    },
+    "wall_seconds": 2.40191,
+    "peak_process_rss_bytes": 457785344,
+    "energy_kwh": null
+  },
+  "cpu_probe": {
+    "purpose": "synthetic-test",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "model_files": {
+      "model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+    },
+    "input_sha256": "b333183019f19cab2bf503893bbbd8131c886c114eb5a32e3cd65f79fed07aa3",
+    "bytes_per_trial": 90910720,
+    "batch": 1,
+    "threads": 1,
+    "quantization": "none (FP32)",
+    "decoding": "none",
+    "warm_passes": 20,
+    "cases_per_pass": 8,
+    "trials": [
+      {
+        "trial": 0,
+        "environment": [
+          "Darwin",
+          "arm64",
+          "3.12.16"
+        ],
+        "end_to_end_seconds": 1.9615215,
+        "warm_cases_per_second": 308.90821257941616
+      },
+      {
+        "trial": 0,
+        "environment": [
+          "Linux",
+          "x86_64",
+          "3.12.12"
+        ],
+        "end_to_end_seconds": 29.724871625000002,
+        "warm_cases_per_second": 192.54068643984618
+      },
+      {
+        "trial": 1,
+        "environment": [
+          "Linux",
+          "x86_64",
+          "3.12.12"
+        ],
+        "end_to_end_seconds": 29.557485084,
+        "warm_cases_per_second": 243.42216634998832
+      },
+      {
+        "trial": 1,
+        "environment": [
+          "Darwin",
+          "arm64",
+          "3.12.16"
+        ],
+        "end_to_end_seconds": 1.8256734169999973,
+        "warm_cases_per_second": 338.98457764947375
+      },
+      {
+        "trial": 2,
+        "environment": [
+          "Darwin",
+          "arm64",
+          "3.12.16"
+        ],
+        "end_to_end_seconds": 1.5995940419999997,
+        "warm_cases_per_second": 337.3152939959406
+      },
+      {
+        "trial": 2,
+        "environment": [
+          "Linux",
+          "x86_64",
+          "3.12.12"
+        ],
+        "end_to_end_seconds": 70.64499275,
+        "warm_cases_per_second": 245.1875942855522
+      }
+    ],
+    "labels_and_states_match": true,
+    "maximum_confidence_difference": 7.000000001866624e-08
+  }
+}

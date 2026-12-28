@@ -1,0 +1,5 @@
+# Optional, fixed CPU baselines. Core intake, rules, replay and scoring use Python alone.
+numpy==2.2.6
+onnxruntime==1.22.1
+scikit-learn==1.7.2
+tokenizers==0.21.4
