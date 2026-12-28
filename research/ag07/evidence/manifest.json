@@ -1,0 +1,57 @@
+{
+  "cases": [],
+  "comparators": [],
+  "edition": "ag07-intake-20261228-v1",
+  "exclusions": [],
+  "expected_cases": null,
+  "mode": "independent",
+  "protocol": "ag07/1.0",
+  "quality": null,
+  "set_id": "ae2b15662f7d8a7729560bb1509f9db21589a6e60a6fdb65c14bf3288425573d",
+  "source_exclusions": [
+    {
+      "owner_decision": "exclude",
+      "reason": "correspondence",
+      "source": "dispatch"
+    },
+    {
+      "owner_decision": "exclude",
+      "reason": "illustrations",
+      "source": "lane-r1"
+    },
+    {
+      "owner_decision": "exclude",
+      "reason": "context-only",
+      "source": "paper-v04"
+    },
+    {
+      "owner_decision": "exclude",
+      "reason": "illustrations",
+      "source": "worksheet-v03"
+    },
+    {
+      "owner_decision": "exclude",
+      "reason": "context-only",
+      "source": "atlas-v01"
+    },
+    {
+      "owner_decision": "exclude",
+      "reason": "budget-only",
+      "source": "ledger-r1"
+    },
+    {
+      "owner_decision": "exclude",
+      "reason": "operational-and-unit-tests",
+      "source": "fixture-pad-v010"
+    },
+    {
+      "owner_decision": "exclude",
+      "reason": "operational-documentation",
+      "source": "platform-guide"
+    }
+  ],
+  "training_registry": {
+    "families": [],
+    "sources": []
+  }
+}

@@ -1,0 +1,15 @@
+# Use a private directory outside this checkout for evaluation records.
+*.jsonl
+*.json
+*.csv
+*.log
+*.sqlite*
+.coverage*
+.coverage/
+htmlcov/
+runs/
+collection/
+!evidence/intake.json
+!evidence/manifest.json
+!evidence/receipt.json
+!evidence/tables.csv

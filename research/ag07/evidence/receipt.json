@@ -1,0 +1,116 @@
+{
+  "gate": "no_verified_cases",
+  "intake": {
+    "accepted_unique": 0,
+    "ambiguous_cases": 0,
+    "by_cohort": {
+      "changed": 0,
+      "missing": 0,
+      "stable": 0
+    },
+    "by_specialist": {
+      "AG01": 0,
+      "AG02": 0,
+      "AG03": 0,
+      "AG04": 0,
+      "AG05": 0,
+      "AG06": 0
+    },
+    "by_split": {
+      "holdout": 0,
+      "validation": 0
+    },
+    "edition": "ag07-intake-20261228-v1",
+    "evaluation_sources": 0,
+    "excluded_sources": 8,
+    "expected_cases": null,
+    "families": {
+      "holdout": 0,
+      "validation": 0
+    },
+    "mode": "independent",
+    "protocol": "ag07/1.0",
+    "quality_preregistered": false,
+    "reference_views": 0,
+    "rejected": 0,
+    "repeat_slots": 0,
+    "scheduled_slots": 0,
+    "set_id": "ae2b15662f7d8a7729560bb1509f9db21589a6e60a6fdb65c14bf3288425573d",
+    "submitted": 0,
+    "training_source_ids": 0,
+    "unknown": 0
+  },
+  "ledger": {
+    "accounting_status": "no_calls",
+    "by_role": {
+      "luna": {
+        "cached": 0,
+        "failed": 0,
+        "input": 0,
+        "output": 0,
+        "requested": 0,
+        "successful": 0,
+        "trace_usd": null
+      },
+      "sol": {
+        "cached": 0,
+        "failed": 0,
+        "input": 0,
+        "output": 0,
+        "requested": 0,
+        "successful": 0,
+        "trace_usd": null
+      }
+    },
+    "cached_input_tokens": 0,
+    "failed": 0,
+    "input_tokens": 0,
+    "output_including_reasoning": 0,
+    "planned": {
+      "ambiguous_missing_luna": 0,
+      "by_cohort": {
+        "luna": {},
+        "sol": {}
+      },
+      "calls": {
+        "luna": 0,
+        "sol": 0
+      },
+      "extra_luna": 0,
+      "hard_limit_usd": "5.00",
+      "original_r1": {
+        "astra": 0,
+        "base_usd": "0.61",
+        "expanded_estimate_usd": "2.41",
+        "luna": 7542,
+        "sol": 18,
+        "working_usd": "80.00"
+      },
+      "portfolio_absolute_usd": "100.00",
+      "portfolio_working_usd": "85.00",
+      "preapproved_reservation_usd": "2.56",
+      "retries": 0,
+      "worst_case_usd": "0"
+    },
+    "prior_committed_usd": "0",
+    "remaining_authorized_usd": "2.56",
+    "requested": 0,
+    "reserved_pending_usd": "0",
+    "reviewed_accepted_outcomes": 0,
+    "settled_per_accepted_usd": null,
+    "settled_usd": null,
+    "settlement_record": null,
+    "sol_minus_luna_trace_cost_per_case": {
+      "ci95": null,
+      "complete_pairs": 0,
+      "mean_usd": null
+    },
+    "standard_estimate_usd": "0",
+    "stop_reason": null,
+    "successful": 0,
+    "trace_modeled_usd": null,
+    "unrequested": 0,
+    "usage_complete": true
+  },
+  "worker": 7
+}
